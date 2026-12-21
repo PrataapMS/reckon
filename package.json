@@ -31,13 +31,13 @@
     "job": "tsx --env-file-if-exists=.env apps/jobs/src/cli.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^24.19.5",
     "dependency-cruiser": "^18.9.1",
     "esbuild": "^0.28.0",
     "fast-check": "^4.11.0",
-    "tsx": "^4.23.0",
-    "turbo": "^2.11.14",
+    "tsx": "^4.23.16",
+    "turbo": "^2.11.17",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },

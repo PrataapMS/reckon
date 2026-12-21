@@ -14,7 +14,7 @@
     "@reckon/api": "workspace:*",
     "@reckon/jobs": "workspace:*",
     "@reckon/runtime": "workspace:*",
-    "hono": "^4.13.19"
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

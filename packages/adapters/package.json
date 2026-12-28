@@ -8,9 +8,9 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@netlify/blobs": "^11.1.13",
+    "@netlify/blobs": "^11.1.15",
     "@reckon/core": "workspace:*",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "pg": "^8.13.0",
     "web-push": "^4.0.0",
     "zod": "^4.6.7"
